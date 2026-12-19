@@ -1,4 +1,4 @@
-## [Unreleased]
+## [0.3.6]
 - Widen `analyzer` constraint to `>=8.4.1 <15.0.0` (supports analyzer 14 used by freezed 4.x), and widen `build` to `>=4.0.2 <6.0.0` and `http` to `>=1.2.0 <2.0.0` so projects with newer toolchains resolve without `dependency_overrides` (no source changes)
 
 ## [0.3.5]
